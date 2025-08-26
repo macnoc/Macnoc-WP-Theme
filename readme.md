@@ -102,7 +102,7 @@ If you encounter any issues or have questions:
 
 ## 🔄 Changelog
 
-### Version 100.0
+### Version 1.0.0
 - Initial release
 - Full Site Editing support
 - Block patterns and template parts
