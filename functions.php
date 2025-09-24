@@ -4,7 +4,7 @@
  *
  * @link https://developer.wordpress.org/themes/basics/theme-functions/
  *
- * @package najla
+ * @package macnoc
  * @since 1.0.0
  */
 
@@ -15,15 +15,15 @@
  *
  * @return void
  */
-function najla_styles() {
+function macnoc_styles() {
 	wp_enqueue_style(
-		'najla-style',
+		'macnoc-style',
 		get_stylesheet_uri(),
 		[],
 		wp_get_theme()->get( 'Version' )
 	);
 }
-add_action( 'wp_enqueue_scripts', 'najla_styles' );
+add_action( 'wp_enqueue_scripts', 'macnoc_styles' );
 
 /**
  * Enqueue the js files.
@@ -32,17 +32,17 @@ add_action( 'wp_enqueue_scripts', 'najla_styles' );
  *
  * @return void
  */
-function najla_scripts() {
+function macnoc_scripts() {
 	// Enqueue main script
 	wp_enqueue_script(
-		'najla-script',
+		'macnoc-script',
 		get_template_directory_uri() . '/assets/js/script.js',
 		[],
 		wp_get_theme()->get( 'Version' ),
 		true
 	);
 }
-add_action( 'wp_enqueue_scripts', 'najla_scripts' );
+add_action( 'wp_enqueue_scripts', 'macnoc_scripts' );
 
 /**
  * Load the logo shortcode.
