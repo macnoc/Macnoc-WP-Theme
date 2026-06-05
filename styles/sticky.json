@@ -1,0 +1,13 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.8/theme.json",
+	"version": 3,
+	"title": "Sticky",
+	"slug": "sticky",
+	"blockTypes": [
+		"core/template-part",
+		"core/header"
+	],
+	"styles": {
+		"css": "& { position: fixed; top: 0; left: 0; right: 0; width: 100%; z-index: 999; margin: 0; }"
+	}
+}

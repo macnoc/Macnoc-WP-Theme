@@ -7,8 +7,8 @@ Tags: full-site-editing, block-patterns
 Text Domain: macnoc-wp-theme
 Requires at least: 6.4
 Requires PHP: 7.4
-Tested up to: 6.4
-Version: 100.0
+Tested up to: 7.0
+Version: 0.5
 
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -19,15 +19,13 @@ html {
   scroll-behavior: smooth;
 }
 
-@media screen and (prefers-reduced-motion: reduce) {
-  
-}
+@media screen and (prefers-reduced-motion: reduce) {}
 
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark light;
 
-    
+
   }
 }
 

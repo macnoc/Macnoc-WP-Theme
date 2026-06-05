@@ -2,15 +2,6 @@
 	"$schema": "https://schemas.wp.org/wp/6.8/theme.json",
 	"settings": {
 		"appearanceTools": true,
-		"color": {
-			"palette": [
-				{
-					"color": "#00a6f4",
-					"name": "Primary",
-					"slug": "primary"
-				}
-			]
-		},
 		"layout": {
 			"contentSize": "745px",
 			"wideSize": "1340px"
@@ -28,38 +19,43 @@
 			"defaultSpacingSizes": false,
 			"spacingSizes": [
 				{
-					"name": "Tiny",
-					"size": "clamp(10px, 2.3vw, 10px)",
-					"slug": "20"
+					"name": "XX-Small",
+					"size": "clamp(0.15rem, 0.1rem + 0.2vw, 0.5rem)",
+					"slug": "10"
 				},
 				{
 					"name": "X-Small",
-					"size": "clamp(10px, 2.3vw, 20px)",
-					"slug": "30"
+					"size": "clamp(0.25rem, 0.2rem + 0.5vw, 0.75rem)",
+					"slug": "20"
 				},
 				{
 					"name": "Small",
-					"size": "clamp(10px, 2.3vw, 30px)",
+					"size": "clamp(0.5rem, 0.4rem + 1vw, 1rem)",
+					"slug": "30"
+				},
+				{
+					"name": "Medium",
+					"size": "clamp(0.75rem, 0.5rem + 1.5vw, 1.5rem)",
 					"slug": "40"
 				},
 				{
-					"name": "Regular",
-					"size": "clamp(30px, 2.3vw, 50px)",
+					"name": "Large",
+					"size": "clamp(1rem, 0.8rem + 2vw, 2.25rem)",
 					"slug": "50"
 				},
 				{
-					"name": "Large",
-					"size": "clamp(30px, 5vw, 70px)",
+					"name": "X-Large",
+					"size": "clamp(1.25rem, 1rem + 3vw, 3rem)",
 					"slug": "60"
 				},
 				{
-					"name": "X-Large",
-					"size": "clamp(50px, 5vw, 90px)",
+					"name": "XX-Large",
+					"size": "clamp(1.5rem, 1rem + 4vw, 4.5rem)",
 					"slug": "70"
 				},
 				{
-					"name": "XX-Large",
-					"size": "clamp(70px, 10vw, 140px)",
+					"name": "XXX-Large",
+					"size": "clamp(2rem, 1.5rem + 5vw, 6rem)",
 					"slug": "80"
 				}
 			]
@@ -76,57 +72,110 @@
 			],
 			"fontSizes": [
 				{
-					"fluid": false,
+					"fluid": {
+						"min": "0.65rem",
+						"max": "0.875rem"
+					},
 					"name": "X-Small",
-					"size": "0.625rem",
+					"size": "0.875rem",
 					"slug": "x-small"
 				},
 				{
-					"fluid": false,
+					"fluid": {
+						"min": "0.75rem",
+						"max": "1rem"
+					},
 					"name": "Small",
-					"size": "0.875rem",
+					"size": "1rem",
 					"slug": "small"
 				},
 				{
 					"fluid": {
-						"max": "1rem",
-						"min": "0.875rem"
+						"min": "0.875rem",
+						"max": "1.25rem"
 					},
 					"name": "Medium",
-					"size": "1rem",
+					"size": "1.25rem",
 					"slug": "medium"
 				},
 				{
 					"fluid": {
-						"max": "1.375rem",
-						"min": "1.125rem"
+						"min": "1rem",
+						"max": "1.5rem"
 					},
 					"name": "Large",
-					"size": "1.38rem",
+					"size": "1.5rem",
 					"slug": "large"
 				},
 				{
 					"fluid": {
-						"max": "2rem",
-						"min": "1.75rem"
+						"min": "1.25rem",
+						"max": "2rem"
 					},
-					"name": "XL",
-					"size": "1.75rem",
+					"name": "X-Large",
+					"size": "2rem",
 					"slug": "x-large"
 				},
 				{
 					"fluid": {
-						"max": "3rem",
-						"min": "2.15rem"
+						"min": "1.5rem",
+						"max": "2.75rem"
 					},
-					"name": "XXL",
-					"size": "2.15rem",
+					"name": "XX-Large",
+					"size": "2.75rem",
 					"slug": "xx-large"
+				},
+				{
+					"fluid": {
+						"min": "1.75rem",
+						"max": "3.5rem"
+					},
+					"name": "XXX-Large",
+					"size": "3.5rem",
+					"slug": "xxx-large"
+				},
+				{
+					"fluid": {
+						"min": "2rem",
+						"max": "4.5rem"
+					},
+					"name": "Display 3",
+					"size": "4.5rem",
+					"slug": "display-3"
+				},
+				{
+					"fluid": {
+						"min": "2.25rem",
+						"max": "5.5rem"
+					},
+					"name": "Display 2",
+					"size": "5.5rem",
+					"slug": "display-2"
+				},
+				{
+					"fluid": {
+						"min": "2.5rem",
+						"max": "7rem"
+					},
+					"name": "Display 1",
+					"size": "7rem",
+					"slug": "display-1"
 				}
 			],
 			"writingMode": true
 		},
 		"useRootPaddingAwareAlignments": true
+	},
+	"styles": {
+		"spacing": {
+			"blockGap": "var(--wp--preset--spacing--40)",
+			"padding": {
+				"right": "0",
+				"left": "0",
+				"top": "0",
+				"bottom": "0"
+			}
+		}
 	},
 	"version": 3
 }

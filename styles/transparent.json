@@ -1,0 +1,13 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.8/theme.json",
+	"version": 3,
+	"title": "Transparent",
+	"slug": "transparent",
+	"blockTypes": [
+		"core/template-part",
+		"core/group"
+	],
+	"styles": {
+		"css": "& { position: absolute; top: 0; left: 0; right: 0; width: 100%; z-index: 100; }"
+	}
+}
